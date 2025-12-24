@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* The Exact Colors from your Replit Copy */
+  --color-background: 222 47% 4%;
+  --color-foreground: 0 0% 95%;
+  
+  --color-card: 222 45% 5%;
+  --color-card-foreground: 0 0% 95%;
+  
+  --color-popover: 222 42% 8%;
+  --color-popover-foreground: 0 0% 95%;
+  
+  --color-primary: 261 80% 60%;
+  --color-primary-foreground: 0 0% 98%;
+  
+  --color-secondary: 222 38% 12%;
+  --color-secondary-foreground: 0 0% 95%;
+  
+  --color-muted: 222 37% 10%;
+  --color-muted-foreground: 0 0% 65%;
+  
+  --color-accent: 189 60% 50%;
+  --color-accent-foreground: 0 0% 98%;
+  
+  --color-destructive: 0 84% 45%;
+  --color-destructive-foreground: 0 0% 98%;
+  
+  --color-border: 222 35% 10%;
+  --color-input: 222 35% 25%;
+  --color-ring: 261 80% 60%;
+  
+  --radius: 0.5rem;
+}
+
+/* 1. Global Reset */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: hsl(var(--color-background));
+  color: hsl(var(--color-foreground));
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  /* The "Magic" Background Gradient */
+  background-image: 
+    radial-gradient(circle at 50% 0%, hsl(261 80% 60% / 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 0% 0%, hsl(189 60% 50% / 0.1) 0%, transparent 50%);
+  background-attachment: fixed;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* 2. The Glass Panel Effect */
+.glass-panel {
+  background-color: hsl(var(--color-background) / 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid hsl(var(--color-border));
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+/* 3. The Neon Glows */
+.glow-violet {
+  box-shadow: 0 0 20px hsl(261 80% 60% / 0.2);
+  border-color: hsl(261 80% 60% / 0.5);
+}
+
+.text-shadow-cyan {
+  text-shadow: 0 0 10px hsl(189 60% 50% / 0.5);
+}
+
+/* 4. Mechanical Button Feel */
+.mechanical-btn {
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.mechanical-btn:hover {
+  transform: scale(1.02);
+  filter: brightness(1.1);
+}
+.mechanical-btn:active {
+  transform: scale(0.98);
+}
